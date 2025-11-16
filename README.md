@@ -25,12 +25,12 @@ The repository mirrors the full workflow of the thesis: from survey data to soun
 
 The first step is a categorical latent class analysis on indicators of sound reinfocrements systems collected in the survey.
 
-<img src="figures/c5_nominal_ind.png" width="40%">
+<img src="figures/c5_nominal_ind.png" width="50%">
 
 *Figure 1 – Nominal indicators (reference speaker family, rotation, configuration of second pair and subs) by latent sound reinforcement system classes.*
 
 
-<img src="figures/c5_ordinal_ind.png" width="40%">
+<img src="figures/c5_ordinal_ind.png" width="50%">
 
 *Figure 2 – Ordinal indicators (suspension height, left–right spacing, subwoofer count) by latent sound reinforcement system classes.*
 
@@ -46,11 +46,11 @@ Together these figures define the five sound reinforcement system types used thr
 
 For each class, a representative sound reinforcement system layout is then CDPS-simulated and collapsed into a single class-based far-field directivity pattern.
 
-<img src="figures/system_types.png" width="25%">
+<img src="figures/system_types.png" width="35%">
 
 *Figure 3 – Visualisation of sound reinforcement system classes during modeling stage*
 
-<img src="figures/Dir_semi-pro.png" width="25%">
+<img src="figures/Dir_semi-pro.png" width="35%">
 
 *Figure 4 – Horizontal and vertical polar cuts (63–8000 Hz) of the class-based far-field patterns for a sound reinforcement system classes. These patterns are used as the directional source term \(D_C\) in ISO 9613-2 forecasts.*
 
@@ -58,7 +58,7 @@ For each class, a representative sound reinforcement system layout is then CDPS-
 
 Class-based forecasts are validated at real small-scale open-air events. FOH measurements are used to calibrate source power, and off-axis receivers probe the immission field.
 
-<img src="figures/pred_err_reg_offaxis.png" width="25%">
+<img src="figures/pred_err_reg_offaxis.png" width="35%">
 
 *Figure 5 – Absolute prediction error \(|\Delta L|\) for A- and C-weighted equivalent levels over off-axis receiver angle. Shaded area marks the ±3 dB tolerance usually assumed for ISO 9613-2; regression lines illustrate the weak dependence of error on receiver angle.*
 
