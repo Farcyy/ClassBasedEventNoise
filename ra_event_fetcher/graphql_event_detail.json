@@ -1,0 +1,7 @@
+{
+    "operationName": "GET_EVENT_DETAIL",
+    "variables": {
+      "id": "__EVENT_ID__"
+    },
+    "query": "query GET_EVENT_DETAIL($id: ID!) { event(id: $id) { id title content cost contentUrl date startTime endTime interestedCount isTicketed isFestival hasSecretVenue live venue { name address contentUrl } promoters { name contentUrl } promotionalLinks { title url } tickets(queryType: AVAILABLE) { title priceRetail currency { code } } admin { username } genres { name } } }"
+  }

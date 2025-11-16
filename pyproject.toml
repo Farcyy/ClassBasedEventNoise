@@ -1,0 +1,46 @@
+[project]
+name = "class-based-eventnoise"
+version = "0.1.0"
+description = "Class-based directivity & noise tooling for small open-air music events"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Constantin von Estorff" }]
+
+# Runtime deps
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "pyyaml",
+  "spharpy",
+  "acoustic-toolbox",
+  "librosa",
+  "statsmodels",
+  "pyproj",
+  "srtm.py",
+  "factor-analyzer",
+  "semopy",
+  "joblib",
+  "category-encoders",  
+  "pyarrow",
+  "folium",
+  "staticmap",
+  "scikit-posthocs",
+  "tqdm",
+  "fisher",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab", "ipykernel"]
+dev = ["pytest", "pytest-cov", "ruff", "black", "mypy", "pandas-stubs"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["class_based_directivity*"]
